@@ -1,0 +1,32 @@
+<svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20.000000" height="20.000000" fill="none" customFrame="#000000" mask="url(#mask_0)">
+	<mask id="mask_0" width="20.000000" height="20.000000" x="0.000000" y="0.000000" maskUnits="userSpaceOnUse">
+		<g filter="url(#pixso_custom_mask_type_alpha)">
+			<g id="Mask" customFrame="url(#clipPath_1)">
+				<rect id="Mask" width="20.000000" height="20.000000" x="0.000000" y="0.000000" />
+				<g id="image fill" clip-path="url(#clipPath_2)" customFrame="url(#clipPath_2)">
+					<rect id="image fill" width="20.000000" height="20.000000" x="0.000000" y="0.000000" />
+					<g id="image" clip-path="url(#clipPath_3)" customFrame="url(#clipPath_3)">
+						<rect id="image" width="20.000000" height="20.000000" x="0.000000" y="0.000000" />
+						<path id="Vector" d="M17.3175 10.4425L11.6925 16.0675C11.4483 16.3117 11.0517 16.3117 10.8075 16.0675C10.5633 15.8233 10.5633 15.4275 10.8075 15.1833L15.3667 10.625L3.125 10.625C2.78 10.625 2.5 10.3458 2.5 10C2.5 9.655 2.78 9.375 3.125 9.375L15.3667 9.375L10.8075 4.8175C10.5633 4.57333 10.5633 4.1775 10.8075 3.93333C11.0517 3.68916 11.4483 3.68916 11.6925 3.93333L17.3175 9.55833C17.4342 9.675 17.5008 9.83416 17.5008 10C17.5008 10.1658 17.4342 10.325 17.3175 10.4425Z" fill="rgb(0,0,0)" fill-rule="nonzero" />
+					</g>
+				</g>
+			</g>
+		</g>
+	</mask>
+	<defs>
+		<clipPath id="clipPath_1">
+			<rect width="20.000000" height="20.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<filter id="pixso_custom_mask_type_alpha">
+			<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 " />
+		</filter>
+		<clipPath id="clipPath_2">
+			<rect width="20.000000" height="20.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_3">
+			<rect width="20.000000" height="20.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="Mask Group" width="20.000000" height="20.000000" x="0.000000" y="0.000000" />
+	<rect id="Background" width="20.000000" height="20.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+</svg>

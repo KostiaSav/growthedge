@@ -1,0 +1,126 @@
+.cases {
+  margin-top: 170px;
+  .btn-secondary {
+    margin-top: 50px;
+  }
+}
+
+.section__header-title {
+  color: rgba(77, 91, 118, 1);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 54px;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.section__header-desc {
+  color: rgba(101, 111, 132, 1);
+  font-size: 14px;
+  font-weight: 400;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.section__header__flex {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+
+.cases__list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  margin-top: 60px;
+}
+
+.case {
+  display: flex;
+  gap: 40px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.35);
+  padding: 50px;
+
+  &:nth-child(2n) {
+    .case__text {
+      order: 2;
+    }
+  }
+  .case__image {
+    flex: 1;
+  }
+  .case__text {
+    flex: 1;
+    .case__text__head {
+      width: fit-content;
+      display: flex;
+      align-self: center;
+      justify-content: center;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.35);
+      border: 1px solid rgba(255, 255, 255, 1);
+      padding: 5px 25px;
+      span {
+        color: rgba(107, 121, 255, 0.97);
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 28px;
+      }
+    }
+
+    .case-title {
+      color: rgba(107, 121, 255, 1);
+      font-size: 26px;
+      font-weight: 400;
+      line-height: 140%;
+      strong {
+        font-size: 40px;
+      }
+    }
+
+    .case-description {
+      color: rgba(101, 111, 132, 1);
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 25.6px;
+    }
+
+    .case-subtitle {
+      color: rgba(0, 0, 0, 1);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 25.6px;
+    }
+
+    .case__list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      list-style: none;
+      padding-left: 34px;
+      margin: 0;
+      li {
+        position: relative;
+        color: rgba(0, 0, 0, 1);
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 25.6px;
+        &::after {
+          content: "";
+          width: 24px;
+          height: 24px;
+          background-image: url("../img/svg/list-icon.svg");
+          position: absolute;
+          left: -36px;
+          top: 0;
+        }
+      }
+    }
+  }
+}

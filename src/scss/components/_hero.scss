@@ -1,0 +1,117 @@
+.hero {
+  margin-top: 120px;
+}
+
+.hero__text {
+  h1 {
+    background: linear-gradient(
+      90deg,
+      rgba(38, 50, 74, 1),
+      rgba(77, 91, 118, 1)
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+
+    font-family: "Mona Sans", sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 120%;
+    letter-spacing: -0.3px;
+    text-transform: capitalize;
+    margin: 0;
+  }
+
+  p {
+    color: rgba(101, 111, 132, 1);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 150%;
+    margin: 20px 0 32px;
+  }
+
+  .hero__btns {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    a {
+      width: 288px;
+      height: 60px;
+    }
+  }
+}
+
+.hero__images {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  height: 420px;
+}
+
+.hero__image {
+  position: absolute;
+  z-index: 2;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+/* задня */
+.hero__image--back {
+  top: -20px;
+  left: -20px;
+  transform: scale(0.95);
+}
+
+/* передня */
+.hero__image--front {
+  bottom: -20px;
+  right: -20px;
+}
+
+/* Задня гіфка */
+.hero__image--back {
+  top: 0;
+  left: 85px;
+  z-index: 1;
+  transform: scale(0.95);
+}
+
+/* Передня гіфка */
+.hero__image--front {
+  bottom: 0;
+  right: 0;
+  z-index: 2;
+}
+
+@media (max-width: 992px) {
+  .hero__images {
+    margin-top: 40px;
+    height: 360px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero__images {
+    height: 300px;
+  }
+
+  .hero__image--back {
+    transform: scale(0.9);
+  }
+}
+
+.hero__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  .hero__text,
+  .hero__images {
+    flex: 1;
+  }
+}

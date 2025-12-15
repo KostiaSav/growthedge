@@ -1,0 +1,66 @@
+.industry-problems {
+  margin-top: 110px;
+}
+
+.industry-problems__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.industry-problems__item {
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.35);
+  padding: 24px 24px 70px;
+  backdrop-filter: blur(6px);
+}
+
+.industry-problems__icon {
+  width: 56px;
+  height: 56px;
+  border: 1px solid rgba(255, 255, 255, 1);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.35);
+  color: #5b6cff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 18px;
+  margin-bottom: 16px;
+  img {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+.industry-problems__item h3 {
+  color: rgba(77, 91, 118, 1);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.industry-problems__item p {
+  color: rgba(101, 111, 132, 0.97);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+@media (max-width: 1200px) {
+  .industry-problems__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .industry-problems__list {
+    grid-template-columns: 1fr;
+  }
+}
